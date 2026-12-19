@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi There, Im Atharwa
 
-<!--
-**awrata/awrata** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Im a junior high school student that interested with game development and programming. Im currently developing a project of game.
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages
+- C#
+- Gdscript
+- Python
+- Typescript
+- Lua
+
+### Game Engine
+- Unity
+- Godot
+- Roblox Studio
+
+## Featured Project
+
+| Name | Description | Status |
+| --- | --- | --- |
+| Why I See This | Narative story telling game with Slice of Life and Horror Psychologic | In Development |
+| Hello Mr President | Side Project about political decition making | In Development |
+
+## Connect
+[Github](https://www.github.com/awrata)
